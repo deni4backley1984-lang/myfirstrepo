@@ -4,7 +4,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Kingsley Finance | Digital Banking</title>
+<title>Kingsley Finance and online store| Digital Banking</title>
 
 <style>
 * {
@@ -386,7 +386,7 @@ button {
     <div class="header">
         <div>
             <h1>Good Morning, Kingsley! ✨</h1>
-            <p>Welcome to your financial dashboard.</p>
+            <p>Welcome to kingsley finance and online store dashboard.</p>
         </div>
 
         <div class="profile">
