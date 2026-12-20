@@ -4,7 +4,11 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<<<<<<< HEAD
 <title>Kingsley Finance and online store| Digital Banking</title>
+=======
+<title>Kingsley Finance & Warehousing| Digital Banking</title>
+>>>>>>> 012e158638b333a544589294f3094959d5d2f76c
 
 <style>
 * {
